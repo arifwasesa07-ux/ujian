@@ -1,0 +1,11 @@
+{
+  "name": "Ujian Sekolah",
+  "description": "Aplikasi Ujian Sekolah modern dengan template Sneat Dashboard, manajemen Guru, Siswa, Bank Soal, Kartu Peserta, Daftar Hadir, Berita Acara, Monitor Live Ujian, dan mode ujian siswa dengan proteksi tab-lock.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
